@@ -1,36 +1,150 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Instructor Profile & Course Card Components
 
-## Getting Started
+## Project Overview
 
-First, run the development server:
+This project was developed as a technical assignment for the Software Engineering Intern (Full-Stack & UI/UX Design) position at Pied Piper Innovation (Pvt) Ltd.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+The objective is to develop two reusable, responsive, and interactive frontend components based on the provided reference designs.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Technologies Used
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- Next.js
+- React.js
+- TypeScript
+- Tailwind CSS
+- Lucide React
+- Git and GitHub
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Features
 
-## Learn More
+### Instructor Profile Card
 
-To learn more about Next.js, take a look at the following resources:
+- Instructor profile and banner images
+- Instructor name and professional title
+- Enrollment count, follower count, and rating
+- Skills and expertise categories
+- Interactive Follow and Unfollow button
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### Course Card
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- Course thumbnail and category label
+- Interactive Bookmark button
+- Instructor information
+- Course title and language
+- Course rating, enrollment count, and difficulty level
+- Skills and category tags
+- Current and original pricing
 
-## Deploy on Vercel
+## Installation and Setup
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### Prerequisites
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- Node.js
+- npm
+- Git
+
+### Running the Application
+
+1. Clone the GitHub repository.
+2. Open the project directory.
+3. Install the required dependencies using `npm install`.
+4. Start the development server using `npm run dev`.
+5. Open http://localhost:3000 in your browser.
+
+### Production Build
+
+Run `npm run build` to create an optimized production build.
+
+Run `npm run start` to start the production server after a successful build.
+
+## Project Structure
+
+- `app/` – Main application page, layout, and global styles.
+- `components/` – Reusable frontend components.
+- `data/` – Structured mock instructor and course data.
+- `types/` – TypeScript interfaces.
+- `public/images/` – Local image assets.
+- `screenshots/` – Screenshots of the completed implementation.
+
+## Architectural Decisions
+
+### Reusable Components
+
+The InstructorCard and CourseCard are implemented as independent React components. Both components receive their data through props. The shared TagList component reduces duplicate code.
+
+### Separation of Concerns
+
+UI components, mock data, and TypeScript interfaces are maintained in separate files. This makes the project easier to understand, update, and maintain.
+
+### Type Safety
+
+TypeScript interfaces define the structure of instructor and course data and help identify type-related errors during development.
+
+### State Management
+
+React's useState hook manages Follow and Bookmark interactions. Local state is used because these interactions do not require a complex global state management system.
+
+### Responsive Design
+
+Tailwind CSS responsive breakpoints, flexible layouts, and maximum card widths are used to adapt the interface to different screen sizes.
+
+### Image Handling
+
+Images are stored locally in the public directory and displayed using the Next.js Image component.
+
+### Accessibility
+
+Interactive controls use semantic button elements, ARIA attributes, and visible keyboard focus indicators.
+
+## Code Quality
+
+The following commands are used for code validation:
+
+- `npx eslint .`
+- `npx tsc --noEmit`
+- `npm run build`
+
+## Screenshots
+
+### Desktop View
+
+![Desktop View](screenshots/desktop.png)
+
+### Mobile Instructor Card
+
+![Mobile Instructor Card](screenshots/mobile-instructor.png)
+
+### Mobile Course Card
+
+![Mobile Course Card](screenshots/mobile-course.png)
+
+### Following State
+
+![Following State](screenshots/following.png)
+
+### Bookmarked State
+
+![Bookmarked State](screenshots/bookmarked.png)
+
+## Limitations
+
+The application uses static mock data without a backend or database. Follow and Bookmark states reset when the page is refreshed.
+
+## Future Improvements
+
+- Backend API integration
+- Persistent Follow and Bookmark states
+- Dynamic course and instructor information
+- Automated component testing
+
+## Image Credits
+
+Add the original image source links and applicable licenses here.
+
+## Developer
+
+Durangi Madhukalpani
+
+Software Engineering Internship Technical Assignment
+
+December 2026
